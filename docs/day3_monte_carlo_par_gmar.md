@@ -197,3 +197,20 @@ If expected gross margin is `120` and the 5th percentile gross margin is `85`:
 1. `gmar_95 = 120 - 85 = 35`
 
 That means gross margin could fall `35` below expected margin at the 95% confidence framing.
+
+
+## Visual Checks I Should Make
+
+Before trusting the final number, I want to plot the intermediate pieces too. These are the checks I use most often:
+
+- plot historical prices before simulating
+- plot returns before estimating volatility
+- plot random shocks to check the distribution
+- plot simulated prices to inspect possible outcomes
+- plot price paths to see uncertainty over time
+- plot a fan chart to show percentile bands
+- plot the loss distribution before trusting VaR
+- plot the gross margin distribution before trusting GMaR
+- plot correlated shocks to check the correlation logic
+
+I use these visuals to check whether the simulation is behaving roughly the way I expect. If the chart looks strange, I know to check the inputs, the sign conventions, or the shape of the arrays before I trust the result.

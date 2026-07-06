@@ -12,6 +12,7 @@ The goal is to practice the basics behind:
 - PaR and GMaR
 - basic derivative payoffs
 - simple pricing-library structure
+- matplotlib visuals for risk distributions, simulations, stress scenarios, and payoff diagrams
 
 The repo uses synthetic data only. It is meant for learning and interview prep, not production risk reporting.
 
@@ -29,14 +30,17 @@ This repo is intentionally narrow. It is not trying to cover all of quantitative
 - lesson notebooks with guided exercises
 - harder practice notebooks
 - a final mock exam notebook
+- a dedicated Monte Carlo visual workshop notebook
 - a short note on how I use the notebooks
 
 ## Study Order
 
 1. Start with [docs/README.md](docs/README.md).
 2. Open [notebooks/00_sprint_index.ipynb](notebooks/00_sprint_index.ipynb).
-3. Work through each lesson notebook, then the matching practice notebook.
-4. Finish with [notebooks/07_final_mock_exam.ipynb](notebooks/07_final_mock_exam.ipynb).
+3. Work through Day 1 and Day 2 in order: lesson notebook first, then the matching practice notebook.
+4. On Day 3, work through [notebooks/03_day3_lesson.ipynb](notebooks/03_day3_lesson.ipynb), then [notebooks/03a_monte_carlo_visual_workshop.ipynb](notebooks/03a_monte_carlo_visual_workshop.ipynb), then [notebooks/03_day3_practice.ipynb](notebooks/03_day3_practice.ipynb).
+5. Finish Day 4 the same way: lesson notebook first, then the matching practice notebook.
+6. Finish with [notebooks/07_final_mock_exam.ipynb](notebooks/07_final_mock_exam.ipynb).
 
 ## Repo Structure
 
@@ -68,6 +72,7 @@ Everything here uses synthetic data and simplified examples. That keeps the focu
 - building simple stress scenarios
 - using basic simulation logic for Monte Carlo, PaR, and GMaR
 - writing small payoff functions and thinking about how they fit into a pricing library
+- building simple matplotlib charts to inspect simulations and risk results
 
 ## Disclaimer
 

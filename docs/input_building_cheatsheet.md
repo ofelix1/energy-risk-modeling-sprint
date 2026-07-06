@@ -215,3 +215,84 @@ This is the answer format I want to be comfortable using in interviews:
 5. Here is which input is an assumption.
 6. Here is how I calculate each input in Python.
 7. Here is the final result and its interpretation.
+
+
+## Matplotlib Visual Checks
+
+I use these quick plots to inspect the simulation or pricing step before trusting the final number.
+
+### Line Plot
+
+```python
+plt.figure(figsize=(8, 4))
+plt.plot(df["date"], df["price"])
+plt.title("Price History")
+plt.xlabel("Date")
+plt.ylabel("Price")
+plt.grid(True)
+plt.show()
+```
+
+### Histogram
+
+```python
+plt.figure(figsize=(8, 4))
+plt.hist(simulated_losses, bins=30)
+plt.title("Loss Distribution")
+plt.xlabel("Loss")
+plt.ylabel("Frequency")
+plt.grid(True)
+plt.show()
+```
+
+### Scatterplot
+
+```python
+plt.figure(figsize=(6, 6))
+plt.scatter(correlated_shocks[:, 0], correlated_shocks[:, 1], alpha=0.4)
+plt.title("Correlated Shocks")
+plt.xlabel("Power Shock")
+plt.ylabel("Gas Shock")
+plt.grid(True)
+plt.show()
+```
+
+### Vertical VaR Line
+
+```python
+plt.axvline(mc_var_95, linestyle="--", label=f"95% VaR: {mc_var_95:,.0f}")
+```
+
+### Fan Chart
+
+```python
+p5 = np.percentile(price_paths, 5, axis=1)
+p50 = np.percentile(price_paths, 50, axis=1)
+p95 = np.percentile(price_paths, 95, axis=1)
+
+plt.figure(figsize=(9, 5))
+plt.fill_between(range(len(p5)), p5, p95, alpha=0.2)
+plt.plot(p50)
+plt.title("Price Path Fan Chart")
+plt.xlabel("Step")
+plt.ylabel("Price")
+plt.grid(True)
+plt.show()
+```
+
+### Payoff Diagram
+
+```python
+spot_grid = np.linspace(20, 100, 100)
+call_values = np.maximum(spot_grid - strike_price, 0)
+
+plt.figure(figsize=(8, 4))
+plt.plot(spot_grid, call_values)
+plt.title("Call Payoff Diagram")
+plt.xlabel("Spot Price")
+plt.ylabel("Payoff")
+plt.grid(True)
+plt.show()
+```
+
+This visual helps me see whether the distribution or payoff shape matches the calculation I think I wrote. If the chart looks strange, I know to check the variable, the sign, or the array shape before I trust the output.

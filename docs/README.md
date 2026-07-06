@@ -65,10 +65,11 @@ The notebook track is split into guided lessons and harder practice notebooks.
 4. [02_day2_lesson.ipynb](../notebooks/02_day2_lesson.ipynb)
 5. [02_day2_practice.ipynb](../notebooks/02_day2_practice.ipynb)
 6. [03_day3_lesson.ipynb](../notebooks/03_day3_lesson.ipynb)
-7. [03_day3_practice.ipynb](../notebooks/03_day3_practice.ipynb)
-8. [04_day4_lesson.ipynb](../notebooks/04_day4_lesson.ipynb)
-9. [04_day4_practice.ipynb](../notebooks/04_day4_practice.ipynb)
-10. [07_final_mock_exam.ipynb](../notebooks/07_final_mock_exam.ipynb)
+7. [03a_monte_carlo_visual_workshop.ipynb](../notebooks/03a_monte_carlo_visual_workshop.ipynb)
+8. [03_day3_practice.ipynb](../notebooks/03_day3_practice.ipynb)
+9. [04_day4_lesson.ipynb](../notebooks/04_day4_lesson.ipynb)
+10. [04_day4_practice.ipynb](../notebooks/04_day4_practice.ipynb)
+11. [07_final_mock_exam.ipynb](../notebooks/07_final_mock_exam.ipynb)
 
 ## Interactive Workshops
 
