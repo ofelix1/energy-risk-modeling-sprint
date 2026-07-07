@@ -32,6 +32,7 @@ This repo is intentionally narrow. It is not trying to cover all of quantitative
 - a final mock exam notebook
 - a dedicated Monte Carlo visual workshop notebook
 - a short note on how I use the notebooks
+- a method breakdown quick reference in `docs/method_breakdowns.md`
 
 ## Study Order
 
@@ -73,7 +74,9 @@ Everything here uses synthetic data and simplified examples. That keeps the focu
 - using basic simulation logic for Monte Carlo, PaR, and GMaR
 - writing small payoff functions and thinking about how they fit into a pricing library
 - building simple matplotlib charts to inspect simulations and risk results
+- learning the pandas, numpy, scipy, and matplotlib methods behind the calculations, not just copying the formulas
 
 ## Disclaimer
 
 This repo uses synthetic data and simplified examples. It is meant for study, interview prep, and personal learning. It is not intended for production risk reporting, trading decisions, or official valuation work.
+

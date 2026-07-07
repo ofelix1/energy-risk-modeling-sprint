@@ -82,3 +82,5 @@ These are smaller guided checkpoint notebooks:
 
 The notebook style notes are in [`guided_learning_design_rules.md`](./guided_learning_design_rules.md).
 
+The quick method reference is in [Method Breakdowns](./method_breakdowns.md).
+
